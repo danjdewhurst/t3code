@@ -1,0 +1,12 @@
+name: PR watch retry proof
+on:
+  push:
+    branches: [pr-watch-proof-55085]
+permissions: {}
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Intentional failure for watch verification
+        run: exit 1
